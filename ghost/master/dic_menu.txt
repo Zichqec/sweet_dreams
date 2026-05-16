@@ -38,7 +38,7 @@
 
 
 ＊喋り間隔変更後トーク
-：（２０）\![set,serikotalk,false]Interval set to （zen2han（バイト値、１）（replace（バイト値、１）（喋り間隔）（バイト値、１）秒（バイト値、１）s））.
+：（２０）\![set,serikotalk,false]Interval set to （zen2han、（replace、（喋り間隔）、秒、s））.
 
 
 ＊喋り間隔黙る	
