@@ -1,0 +1,213 @@
+
+＃ランダムトーク
+
+＊
+＄トーク回数＝（トーク回数）＋１
+＞トーク
+
+
+＊トーク
+：（３）Are the shadows in the corner frightening you,\w5 （ユーザ名）?\w9\w9
+
+（１）Worry not.\w9\w9 Demons cannot enter my ward,\w5 so the shadows you see are merely shadows,\w5 nothing more.
+
+
+＊トーク
+：（１５）You are not to blame for being unable to sleep.\w9\w9 （１）Such things happen,\w5 it is out of our control.\w9\w9
+
+（２９）If you find yourself dwelling on this,\w5 we could try to redirect your focus with a calming activity,\w5 such as knitting.
+
+
+＊トーク
+：（１１）Is that a new book on your bedside table?\w9\w9 （１）You've become quite the avid reader,\w5 （ユーザ名）.\w9\w9 I'm proud of you.
+
+
+＊トーク
+：（９）Hmm...\w9\w9\w9\w9
+
+（６）Ah.\w9\w9 （１）Pay it no mind,\w5 （ユーザ名）.\w9\w9 There is nothing to worry about.
+
+
+＊トーク
+：（２７）Is your bed comfortable?\w9\w9 （１）If it has become too warm,\w5 perhaps you could try sitting on the foot of the bed for a short while.
+
+
+＊トーク
+：（２０）Perhaps while I am here you can show me your most recent crafting projects?\w9\w9 （１）Something joyful to lift your spirit...
+
+
+＊トーク
+：（１）The weather tomorrow is supposed to be mild and pleasant.\w9\w9 （２６）It sounds like it will be a good day for cloud watching.\w9\w9
+
+（２９）If you close your eyes,\w5 can you imagine what the skies will look like?\w9\w9 A calming blue,\w5 dotted with puffs of white that look like bunnies or other woodland critters...\w9\w9\w9\w9 （１）It's peaceful,\w5 isn't it?
+
+
+＊トーク
+：（３）Is there something on your mind that keeps you from resting?\w9\w9 （２５）Perhaps you could consider writing about it in a journal.\w9\w9 （２９）Expressing your worrisome thoughts on paper may help to quiet them.
+
+
+＊トーク
+：（２３）If you would like,\w5 we can spend some time picking up your room.\w9\w9 （２７）Not that it is messy,\w5 but it would be a simple task that isn't too stimulating.\w9\w9
+
+（３２）Besides,\w5 tidying up when you cannot sleep is the best kind of tidying.\w9\w9 （３３）The moment you feel tired,\w5 you can stop!
+
+
+＊トーク
+：（２８）Oh,\w5 I have a new coloring book for you!\w9\w9 （１）I'll bring it with me next time.
+
+
+＊トーク
+：（２３）I have made a request to have permanent protection placed over your room,\w5 but it will take some time before a decision is made.\w9\w9 （２５）It is generally considered a last resort,\w5 only to be used when other protective measures have failed,\w5 since such wards come with considerable tradeoffs.\w9\w9
+
+（１）We will find a fitting solution eventually,\w5 and in the meantime,\w5 I am here for you.
+
+
+＊トーク
+：（２０）I wonder if it would be better for you to live near the seashore,\w5 or another place with a soothing ambience.\w9\w9 （２５）Inland cities such as this can be haunting at night,\w5 and hearing the sounds of nature may do you some good.\w9\w9
+
+（１）Worry not for your protection.\w9\w9 （２９）We angels can follow you to any new habitation you choose.
+
+
+＊トーク
+：（２６）Here is an idea:\w9 what if we solved some jigsaw puzzles together?\w9\w9 （２１）That would be fun,\w5 right?\w9\w9
+
+（２０）I will try to find some with pleasant designs and bring them with me soon.
+
+
+＊トーク
+：（１）If sleep does not come to you tonight,\w5 we can sit outside and watch the sunrise together.\w9\w9
+
+（２３）It is a small comfort,\w5 I know,\w5 （２７）but I think it would be less stressful to appreciate the sunrise rather than attempting to shut it out.
+
+
+＊トーク
+：（２３）Sometimes,\w5 we find that demon-induced insomnia persists even after the threat has been abated.\w9\w9 （７）The mind learns to fear the dark,\w5 and to treat the light as a signal that it is safe to sleep.\w9\w9
+
+（２７）You cannot be blamed for this.\w9\w9 It is only natural,\w5 given what you have suffered through.\w9\w9 （１）With time and gentle persistence,\w5 we'll coax your mind back to associating the night with rest.
+
+
+＊トーク
+：（２３）A lack of quality sleep impacts many areas of life,\w5 and makes it difficult to engage in various tasks...\w9\w9 （２５）Please try to be gentle with yourself when you have not had the chance to rest,\w5 okay?
+
+
+＊トーク
+：（２５）Hm,\w5 your bedsheets have become a little frayed,\w5 haven't they...?\w9\w9 （１）Perhaps I can help you find a replacement set.\w9\w9 （２９）Something soft and gentle...
+
+
+＊トーク
+：（２０）Angels are with you even throughout the daytime,\w5 you know.\w9\w9 （１）You may not realize it,\w5 since we don't typically show ourselves directly.\w9\w9 （２９）However,\w5 you're surrounded by sunlight,\w5 and that is our presence.\w9\w9
+
+（２３）We cannot maintain a constant presence forever,\w5 though,\w5 or the world would be damaged by our power.\w9\w9 （２９）So,\w5 we patrol in a cycle,\w5 allowing the world to rest...\w9\w9 （１）and a few of us stay behind during the night to protect particularly troublesome areas.
+
+
+＊トーク
+：（１）Perhaps we could try a candle with a soothing scent...\w9\w9
+
+（２３）You shouldn't leave candles to burn unattended,\w5 of course.\w9\w9 （２９）But as long as I am here to mind it,\w5 it will be alright.
+
+
+＊トーク
+：（１１）Ah,\w5 was there a frightening sound outside?\w9\w9
+
+（１）No harm will come to you,\w5 （ユーザ名）.\w9\w9 I promise.\w9\w9 （２９）My ward keeps all danger at bay.
+
+
+＊トーク
+：（１）Have you been keeping up with your piano practice? I would love to hear you play again.\w9\w9 （２３）Of course,\w5 at this hour it would wake your family...\w9\w9
+
+（２７）Perhaps you can describe to me how your lessons are progressing instead.
+
+
+＊トーク
+：（１１）Do you think it would be soothing to watch sand fall?\w9\w9 （２９）I could bring you an hourglass with a long duration...\w9\w9 （１）Perhaps watching it for a while would help your mind to calm.
+
+
+＊トーク
+：（２０）The colors in your quilt are lovely.\w9\w9 （１）They all work together harmoniously to make it look inviting and warm.\w9\w9 （２９）You've picked well.
+
+
+＊トーク
+：（３１）There are many fireflies visible from your window right now,\w5 if you'd like to come and see.\w9\w9
+
+（１）How wonderful...
+
+
+＊トーク
+：（２５）If it helps you feel better,\w5 you are not the only child targeted by the demons.\w9\w9 （２７）There are others who understand your struggle,\w5 although you haven't met them yet.\w9\w9
+
+（２９）There are many angels that work through the night to ensure everyone is protected.
+
+
+＊トーク
+：（２３）There's no need to worry on my behalf,\w5 I can stay awake throughout the night without issue.\w9\w9 （１）Because angels are the source of your day and night cycle,\w5 we live outside of it,\w5 and spend much more time awake than humans do.\w9\w9
+
+（２９）I will be awake for several more cycles before I require rest.
+
+
+＊トーク
+：（１１）Even though there are demons here at night,\w5 would you believe that the realm of the angels is actually a more difficult place to sleep?\w9\w9
+
+（２９）Some humans imagine it to be a peaceful place,\w5 but it is actually quite busy!\w9\w9 （２５）There is constantly work to be done,\w5 so there is no end to the hustle and bustle.\w9\w9 （３１）It's very bright,\w5 too!\w9\w9 （３３）That is simply the reality of being among a population of angels.\w9\w9
+
+（１）It would be hard for a human to sleep under those conditions,\w5 so it is better for you to remain here,\w5 under the protection of just one angel.
+
+
+＊トーク
+：（３１）Ah...\w9\w9\w9\w9 （１）（ユーザ名）,\w5 do you like insects?
+
+＿＊Yes	LikeBugs
+＿＊No	DislikeBugs
+
+
+＊LikeBugs
+：（１）Excellent.\w9\w9 （２６）Turn around then,\w5 and look at the wall behind you- slowly!\w9\w9
+
+（２１）It seems a beetle has come to visit you!
+
+
+＊DislikeBugs
+：（１）...\w9\w9 Then,\w5 close your eyes for a moment.\w9\w9 （３４）Yes,\w5 very good...\w9\w9
+
+...\w9\w9 ...\w9\w9
+
+（２１）There!\w9\w9 （１）You may open your eyes now.\w9\w9 （２９）The intruder has been returned to the outdoors,\w5 where he belongs.
+
+
+＊トーク
+：（２０）Do you need a drink of water?\w9\w9 （２４）Don't hesitate to fetch one if you need it,\w5 I can extend my protection to accomodate.
+
+
+＃Counting minigame. The score is set to -1 here because it will be immediately increased by 2 when the game actually starts, bringing it to 1.
+＊トーク
+＄CountGameScore＝－１
+：（２０）Would you like to play a little game?\w9\w9 （１３）We could count upwards,\w5 taking turns,\w5 and see who can count the highest!\w9\w9
+
+（３２）I am quite good at this game,\w5 so choose wisely...
+
+＿＊Play	CountGamePlay
+＿＊Don't play	CountGameSkip
+
+
+＊CountGamePlay
+＄CountGameScore＝（CountGameScore）＋２
+＞CountGameWin	（CountGameScore）＋１＞１０００
+：（３２）（zen2han、（CountGameScore））\w9\w9
+\f[height,+10]
+＿＊（calc、（CountGameScore）＋１）	CountGamePlay
+\f[height,-10]
+
+＿＊Give up	CountGameCancel
+
+
+＊CountGameWin
+：（２５）... Are you still awake?\w9\w9 （２７）Perhaps we should stop here,\w5 we might be keeping your mind alert without meaning to...\w9\w9
+
+（２９）Very well,\w5 I concede.\w9\w9 （１）Well done,\w5 （ユーザ名）.\w9\w9 I'm impressed with your dedication.
+
+
+＊CountGameCancel
+：（３３）Are you becoming sleepy already?\w9\w9 （２９）It will be best to focus on resting,\w5 then.\w9\w9 （１）Thank you for playing.
+
+
+＊CountGameSkip
+：（１）Very well.\w9\w9 It is good to focus on resting instead.

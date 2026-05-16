@@ -1,0 +1,68 @@
+
+＃メニュー
+
+＊メニュー
+：
+＿* Talk	ランダムトークメニュー
+＿* Talk rate	喋り間隔メニュー
+＿* Change username	名前変更メニュー
+
+＿* Close	閉じるメニュー
+
+＊ランダムトークメニュー
+＞
+
+＊喋り間隔メニュー
+：
+＿* Set to 60s	喋り間隔６０秒
+＿* Set to 120s	喋り間隔１２０秒
+＿* Set to 180s	喋り間隔１８０秒
+＿* Set to 300s	喋り間隔３００秒
+＿* Silent	喋り間隔黙る
+
+＊喋り間隔６０秒
+＄喋り間隔	６０秒
+＞喋り間隔変更後トーク
+
+＊喋り間隔１２０秒
+＄喋り間隔	１２０秒
+＞喋り間隔変更後トーク
+
+＊喋り間隔１８０秒
+＄喋り間隔	１８０秒
+＞喋り間隔変更後トーク
+
+＊喋り間隔３００秒
+＄喋り間隔	３００秒
+＞喋り間隔変更後トーク
+
+
+＊喋り間隔変更後トーク
+：（２０）\![set,serikotalk,false]Interval set to （zen2han（バイト値、１）（replace（バイト値、１）（喋り間隔）（バイト値、１）秒（バイト値、１）s））.
+
+
+＊喋り間隔黙る	
+＄喋り間隔	０秒
+：（２０）\![set,serikotalk,false]Talking disabled.
+
+
+＊名前変更メニュー
+：（２０）\![set,serikotalk,false]Enter your name.
+\![open,inputbox,新しいnickname]
+
+
+＊新しいnicknameを教えてもらった
+＄nickname	（新しいnickname）
+：（２０）\![set,serikotalk,false]Name set to （ユーザ名）.
+
+
+＊新しいnicknameを空打ちされた	
+：（２０）\![set,serikotalk,false]Name change canceled.
+
+
+＠ユーザ名
+（when、（変数「nickname」の存在）、（nickname）、little one）
+
+
+＊閉じるメニュー
+：

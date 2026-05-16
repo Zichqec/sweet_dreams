@@ -1,0 +1,24 @@
+
+＃起動と終了
+
+＊初回
+：\1\s[-1]\0\s[-1]\_qOn a dark night during the industrial revolution, you find yourself unable to fall asleep. Then, a soft light appears beside you...\_q\x（１）Good evening,\w5 （ユーザ名）.\w9\w9 It has been some time since I last saw you,\w5 have you been well?\w9\w9\w9
+
+（２３）I suppose my very presence here is an indication that your sleep is troubled once more.\w9\w9 （２７）The demons certainly target you aggressively,\w5 don't they?\w9\w9 It's hardly fair...\w9\w9\w9\w9
+
+（２０）Be that as it may,\w5 have no fear.\w9\w9 （１）I will be here to protect your sleep no matter how many times they return.\w9\w9 （２９）No evil shall invade this place tonight.
+
+
+＊起動
+：（１）Good evening,\w5 （ユーザ名）.\w9\w9 （２３）I heard you are having trouble sleeping again.\w9\w9
+
+（１５）Worry not,\w5 I shall remain here for as long as you need.\w9\w9 （２０）I will protect your sleep,\w5 （１）or if you cannot sleep,\w5 I will keep you company.
+
+
+＊終了
+：（２０）Are you feeling sleepy at last?\w9\w9 （１）Very good.\w9\w9 Rest well,\w5 （ユーザ名）.\w9\w9
+
+（２９）I will be here if you need me,\w5 until morning comes.\w9\w9
+
+＊OnSurfaceRestore
+：（２０）

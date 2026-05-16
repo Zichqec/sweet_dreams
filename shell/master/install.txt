@@ -1,0 +1,5 @@
+charset,Shift_JIS
+name,‚¿‚¢‚³‚È‚Í‚Ë
+type,shell
+directory,JtoFree006llf
+

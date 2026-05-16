@@ -1,0 +1,10 @@
+charset,UTF-8
+type,ghost
+
+name,Sweet Dreams
+craftman,Zichqec
+craftmanw,Zichqec
+sakura.name,Heather
+kero.name,Unknown child
+
+shiori,satori.dll
