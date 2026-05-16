@@ -4,6 +4,7 @@ type,ghost
 name,Sweet Dreams
 craftman,Zichqec
 craftmanw,Zichqec
+craftmanurl,https://ukagaka.zichqec.com/
 sakura.name,Heather
 kero.name,Unknown child
 
