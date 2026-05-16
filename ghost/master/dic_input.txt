@@ -23,3 +23,6 @@
 
 ＊f1が押された
 \![open,readme]
+
+＠homeurl
+https://raw.githubusercontent.com/Zichqec/sweet_dreams/refs/heads/main/
