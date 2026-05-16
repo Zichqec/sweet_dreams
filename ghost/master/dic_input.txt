@@ -20,3 +20,6 @@
 
 ＊rが押された
 \![reload,shiori]
+
+＊f1が押された
+\![open,readme]
